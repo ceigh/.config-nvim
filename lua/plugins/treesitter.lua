@@ -51,6 +51,7 @@ return {
 			"dockerfile",
 			"nginx",
 			"php",
+			"fish",
 		})
 
 		vim.api.nvim_create_autocmd("FileType", {
